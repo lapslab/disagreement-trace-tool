@@ -1,0 +1,11 @@
+{
+  "source": "CODEBOOK_GPT_HUMAN — tutoring codes (6 codes used in Part 3)",
+  "codes": {
+    "Greeting": "The initial interaction between the tutor and student, often at the beginning or end of the session. Anytime a salutation or farewell is exchanged.",
+    "Instruction": "Specific instructions or directions posed by the tutor throughout the lesson.",
+    "Guiding feedback": "Guided practice through a math problem by the tutor. Feedback on the student's work or response and clarification or explanation of a concept or instruction.",
+    "Aligning to prior knowledge": "Instances when the tutor brings attention to a previous math concept that a student knows or has discussed in a session. Tutor aligns the student to previous knowledge using the word 'remember'.",
+    "Understanding/Engagement-Tutor": "The tutor presents checks for understanding as questions to students.",
+    "Encouragement": "Affirmative statements from the tutor recognizing student's efforts, answers, or performance."
+  }
+}

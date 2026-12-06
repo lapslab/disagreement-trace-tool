@@ -1,0 +1,13 @@
+RQ1 from datapoint_table.csv only
+human_kappa vs disagreement_rate
+  chemistry n=4: Spearman rho=-0.8000 (p=0.2); Pearson r=-0.8840 (p=0.116); n=4
+  tutoring n=6: Spearman rho=-0.7701 (p=0.07324); Pearson r=-0.4431 (p=0.3789); n=6
+  pooled within-dataset z n=10: Spearman rho=-0.7816 (p=0.007579); Pearson r=-0.6194 (p=0.05614); n=10
+
+human_kappa vs AC1
+  chemistry n=4: Spearman rho=0.8000 (p=0.2); Pearson r=0.8412 (p=0.1588); n=4
+  tutoring n=6: Spearman rho=0.6983 (p=0.1228); Pearson r=0.4290 (p=0.3959); n=6
+  pooled within-dataset z n=10: Spearman rho=0.7547 (p=0.01164); Pearson r=0.5939 (p=0.07025); n=10
+
+Headline pooled κ vs dis: Spearman -0.7816 (p=0.007579); Pearson -0.6194 (p=0.05614)
+Headline pooled κ vs AC1: Spearman 0.7547 (p=0.01164); Pearson 0.5939 (p=0.07025)

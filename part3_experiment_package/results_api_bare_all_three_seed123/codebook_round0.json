@@ -1,0 +1,13 @@
+{
+  "codes": {
+    "Greeting": "",
+    "Instruction": "",
+    "Guiding feedback": "",
+    "Aligning to prior knowledge": "",
+    "Understanding/Engagement-Tutor": "",
+    "Encouragement": ""
+  },
+  "changes": [],
+  "source": "codebook_bare.json",
+  "context": "This is online math tutoring. The goal is to code a set of common tutor dialog moves."
+}

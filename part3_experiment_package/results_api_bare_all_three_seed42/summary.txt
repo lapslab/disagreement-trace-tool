@@ -1,0 +1,20 @@
+Part 3 Experiment — condition=all_three
+Backend: api
+Random seed: 42
+Reviser: gpt-5.5 | Coders: gpt-5.5 + claude-haiku-4-5
+Round-0 codebook: codebook_bare.json (0 definition words)
+Task context: This is online math tutoring. The goal is to code a set of common tutor dialog moves.
+Signals: ['label', 'reasoning', 'ambiguity'] | N_matched=202
+
+round   pool_k      acc     UE_k  UE_TP  words  cases  chg
+----------------------------------------------------------
+    0   0.4900   0.8749   0.4113     40      0      0    0
+    1   0.4321   0.8793   0.1244     13    262    202    6
+    2   0.4485   0.8907   0.1490     11    347    202    6
+    3   0.4470   0.8917   0.1661     12    417    202    6
+    4   0.4190   0.8858   0.0969     10    491    202    5
+    5   0.4218   0.8867   0.0909      9    543    202    3
+
+TREND: pooled kappa FALLS (0.4900 -> 0.4218, delta=-0.0682)
+
+API cost: $9.3565 across 5397 calls (in=4109423 out=570150 reasoning=0)

@@ -1,0 +1,84 @@
+UTTERANCE TEXT: None of the included files contain tutoring utterance text.
+Excluded deliberately: scored_round*.csv and dual_agent_round*_input.csv (those hold utterance text).
+datapoint_table*.csv have item_id + labels/disagreement/ambiguity only.
+Run logs include reviser codebook snippets (definitions), not student/tutor utterances.
+
+FILE LIST
+========================================================================
+       836  api_three_seed_summary.csv
+            Per-seed per-round metrics table (CSV).
+      2763  api_three_seed_summary.txt
+            Combined three-seed kappa/cost summary (human-readable).
+       299  code/codebook_bare.json
+            Minimal/bare starting codebook used for these runs.
+      1012  code/codebook_gpt_human.json
+            Refined codebook used to regenerate the API signal pool.
+     10236  code/consensus_coding.py
+            LLM transport, usage/cost tracking, parsing helpers.
+      9051  code/regenerate_datapoint_table_api.py
+            Script that rebuilt datapoint_table_api.csv with gpt-5.5+Haiku.
+     39744  code/run_experiment.py
+            Part 3 multi-round experiment driver (ollama/api backends).
+       349  results_api_bare_all_three_seed123/codebook_round0.json
+            Starting bare codebook (empty definitions + context).
+       391  results_api_bare_all_three_seed123/results.csv
+            Round-by-round kappa/accuracy metrics.
+      2738  results_api_bare_all_three_seed123/revised_codebook_round1.json
+            Reviser output codebook after that round.
+      2990  results_api_bare_all_three_seed123/revised_codebook_round2.json
+            Reviser output codebook after that round.
+      3517  results_api_bare_all_three_seed123/revised_codebook_round3.json
+            Reviser output codebook after that round.
+      3837  results_api_bare_all_three_seed123/revised_codebook_round4.json
+            Reviser output codebook after that round.
+      4301  results_api_bare_all_three_seed123/revised_codebook_round5.json
+            Reviser output codebook after that round.
+       952  results_api_bare_all_three_seed123/summary.txt
+            Human-readable experiment summary including API cost.
+     10142  results_api_bare_all_three_seed123_run.log
+            Full stdout run log for that seed (costs, round progress).
+       349  results_api_bare_all_three_seed42/codebook_round0.json
+            Starting bare codebook (empty definitions + context).
+       387  results_api_bare_all_three_seed42/results.csv
+            Round-by-round kappa/accuracy metrics.
+      2830  results_api_bare_all_three_seed42/revised_codebook_round1.json
+            Reviser output codebook after that round.
+      3329  results_api_bare_all_three_seed42/revised_codebook_round2.json
+            Reviser output codebook after that round.
+      3755  results_api_bare_all_three_seed42/revised_codebook_round3.json
+            Reviser output codebook after that round.
+      4246  results_api_bare_all_three_seed42/revised_codebook_round4.json
+            Reviser output codebook after that round.
+      4377  results_api_bare_all_three_seed42/revised_codebook_round5.json
+            Reviser output codebook after that round.
+       950  results_api_bare_all_three_seed42/summary.txt
+            Human-readable experiment summary including API cost.
+     10132  results_api_bare_all_three_seed42_run.log
+            Full stdout run log for that seed (costs, round progress).
+       349  results_api_bare_all_three_seed7/codebook_round0.json
+            Starting bare codebook (empty definitions + context).
+       384  results_api_bare_all_three_seed7/results.csv
+            Round-by-round kappa/accuracy metrics.
+      2953  results_api_bare_all_three_seed7/revised_codebook_round1.json
+            Reviser output codebook after that round.
+      3357  results_api_bare_all_three_seed7/revised_codebook_round2.json
+            Reviser output codebook after that round.
+      3673  results_api_bare_all_three_seed7/revised_codebook_round3.json
+            Reviser output codebook after that round.
+      4347  results_api_bare_all_three_seed7/revised_codebook_round4.json
+            Reviser output codebook after that round.
+      5065  results_api_bare_all_three_seed7/revised_codebook_round5.json
+            Reviser output codebook after that round.
+       950  results_api_bare_all_three_seed7/summary.txt
+            Human-readable experiment summary including API cost.
+     10133  results_api_bare_all_three_seed7_run.log
+            Full stdout run log for that seed (costs, round progress).
+    313940  signal_pool/datapoint_table.csv
+            Original Qwen/Llama signal pool for comparison; NO utterance text.
+    296125  signal_pool/datapoint_table_api.csv
+            API-model signal pool (label/reasoning disagree + ambiguity); NO utterance text.
+     12685  signal_pool/regenerate_api_step1.log
+            Step-1 dual-agent pool regeneration log (costs, eligibility counts).
+========================================================================
+Total files: 37
+Total bytes: 777474
