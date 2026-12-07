@@ -26,3 +26,5 @@ part3_experiment_package/data/*
 "part3_weakstart_results 2/"
 _generate_repo_review.py
 repo_review.txt
+multibehavior_rationales.txt
+tutoring_run_audit*.txt
