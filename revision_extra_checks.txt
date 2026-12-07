@@ -1,0 +1,15 @@
+Pooled kappa vs Understanding/Engagement-Tutor kappa over 42 condition-rounds: Pearson r = 0.8371 (p = 4.90e-12)
+  highest pooled kappa per condition (round): label 0.6258 (2), reasoning 0.6559 (3), ambiguity 0.5983 (1), label_reasoning 0.5695 (4), label_ambiguity 0.6476 (3), reasoning_ambiguity 0.6219 (3), all_three 0.6533 (5)
+
+Codebook change (1 - similarity) vs change in pooled kappa over 50 revision steps: Pearson r = 0.1429 (p = 0.3222); Spearman r = 0.1719 (p = 0.2327)
+  all_three                    highest kappa at round 5, least change at round 4
+  ambiguity                    highest kappa at round 1, least change at round 3
+  bare_all_three_seed123       highest kappa at round 1, least change at round 2
+  bare_all_three_seed42        highest kappa at round 4, least change at round 5
+  bare_all_three_seed7         highest kappa at round 5, least change at round 4
+  label                        highest kappa at round 2, least change at round 4
+  label_ambiguity              highest kappa at round 3, least change at round 2
+  label_reasoning              highest kappa at round 4, least change at round 2
+  reasoning                    highest kappa at round 3, least change at round 5
+  reasoning_ambiguity          highest kappa at round 3, least change at round 4
+  round of least change = round of highest kappa in 0 of 10 runs

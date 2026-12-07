@@ -1,0 +1,24 @@
+RQ1: human kappa vs agent disagreement rate
+  ITS think-aloud (4 codes): Spearman r = -0.8000 (p = 0.2000); Pearson r = -0.8840 (p = 0.1160); n = 4
+  human tutoring (8 codes): Spearman r = -0.5678 (p = 0.1421); Pearson r = -0.3524 (p = 0.3919); n = 8
+  pooled, z-scored within dataset (12 codes): Spearman r = -0.6757 (p = 0.0159); Pearson r = -0.5296 (p = 0.0766); n = 12
+  pooled raw, not standardized: Spearman r = 0.0981 (p = 0.7618); Pearson r = 0.0045 (p = 0.9890); n = 12
+  mean disagreement: ITS think-aloud 0.2402, human tutoring 0.1046
+  leave one code out, pooled Spearman: -0.7724 to -0.6253; largest p = 0.0396
+
+RQ1: human kappa vs agent agreement
+  Gwet's AC1, pooled z: Spearman r = 0.6336 (p = 0.0270); Pearson r = 0.5142 (p = 0.0872); n = 12
+  Cohen's kappa between agents, pooled z: Spearman r = 0.2136 (p = 0.5051); Pearson r = 0.0454 (p = 0.8886); n = 12
+  Greeting: agents agreed on 0.9644 of utterances; Cohen's kappa 0.2390; AC1 0.9627
+
+RQ2: definition length and indicators vs agent disagreement
+  definition length, pooled z: Spearman r = 0.3058 (p = 0.3337); Pearson r = 0.4104 (p = 0.1851); n = 12
+  indicators, ITS think-aloud: Spearman r = 0.8944 (p = 0.1056); Pearson r = 0.9012 (p = 0.0988); n = 4
+  indicators, human tutoring: Spearman r = 0.5808 (p = 0.1311); Pearson r = 0.9382 (p = 0.0006); n = 8
+  indicators, pooled z: Spearman r = 0.8238 (p = 0.0010); Pearson r = 0.9259 (p = 0.0000); n = 12
+  indicators vs disagreement controlling for base rate: partial r = 0.9326 (p = 0.000028)
+  indicators vs disagreement controlling for length: partial r = 0.9183 (p = 0.000066)
+  indicators vs AC1, pooled z: Spearman r = -0.7871 (p = 0.0024); Pearson r = -0.9218 (p = 0.0000); n = 12
+  sensitivity: plan counted as two indicators, pooled z: Spearman r = 0.6935 (p = 0.0124); Pearson r = 0.8454 (p = 0.0005); n = 12
+
+Indicator counts: the coders agreed on 9 of 12 definitions; Cohen's kappa = 0.5200

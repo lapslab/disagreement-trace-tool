@@ -1,0 +1,22 @@
+Qwen 2.5 7B / Llama 3.1 8B
+  Greeting                         kappa = 0.2390  disagreement = 0.0356
+  Instruction                      kappa = 0.6468  disagreement = 0.1246
+  Guiding feedback                 kappa = 0.1092  disagreement = 0.4006
+  Aligning to prior knowledge      kappa = 0.5365  disagreement = 0.0682
+  Understanding/Engagement-Tutor   kappa = 0.5230  disagreement = 0.1246
+  Encouragement                    kappa = 0.4131  disagreement = 0.0593
+  mean inter-agent kappa over 6 codes = 0.4112
+  contested utterances (labels differ on at least one code) = 203 of 337
+  utterances with no assigned codes: agent A = 157, agent B = 50
+
+GPT-5.5 / Claude Haiku 4.5
+  Greeting                         kappa = 0.6594  disagreement = 0.0148
+  Instruction                      kappa = 0.8744  disagreement = 0.0445
+  Guiding feedback                 kappa = 0.4540  disagreement = 0.2018
+  Aligning to prior knowledge      kappa = 0.9662  disagreement = 0.0030
+  Understanding/Engagement-Tutor   kappa = 0.8931  disagreement = 0.0356
+  Encouragement                    kappa = 0.6955  disagreement = 0.0356
+  mean inter-agent kappa over 6 codes = 0.7571
+  contested utterances (labels differ on at least one code) = 105 of 337
+  utterances with no assigned codes: agent A = 69, agent B = 131
+

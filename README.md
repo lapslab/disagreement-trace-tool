@@ -52,6 +52,26 @@ python significance.py --condition all_three
 | `part3_diagnose.py` | Per-code confusion-matrix diagnosis for a revised codebook. |
 | `part_a_close.py` | Mixed-effects models relating ambiguity vs label disagreement to coding accuracy. |
 
+### Scripts for the numbers and figures in the paper
+
+| Script | What it gives in the paper | Output |
+|--------|----------------------------|--------|
+| `table1_12codes.py` | Table 1 for all 12 codes: human-coded n, base rate, disagreement rate with 95% CI, AC1, Cohen's kappa between the agents, definition length, indicators | `table1_12codes.csv` |
+| `rq1_rq2_12codes.py` | RQ1 and RQ2 statistics: correlations within each dataset, pooled after z-scoring, pooled raw, leaving one code out, with AC1 and with Cohen's kappa between the agents; definition length, indicators, partial correlations, and agreement between the two indicator coders | `rq1_rq2_12codes_results.txt` |
+| `reasoning_distance_checks.py` | Reasoning distance vs human kappa (ten codes) and the Welch t-tests on reasoning distance | `reasoning_distance_checks.txt` |
+| `interagent_and_nocode_checks.py` | Cohen's kappa between the agents for both model pairs, contested cases, and outputs with no assigned codes | `interagent_and_nocode_checks.txt` |
+| `revision_extra_checks.py` | Pooled kappa vs Understanding/Engagement-Tutor kappa over the 42 condition-rounds, and the stopping rule | `revision_extra_checks.txt`, `analysis_outputs/all_conditions_trajectories.csv` |
+| `aggregate_trajectory.py` | Mean, range and bootstrap 95% CI per round for the runs from the minimal codebook | `analysis_outputs/aggregate_trajectory.csv` |
+| `figure1_flow.py` | Figure 1 | `revision_flow_n.pdf` |
+| `figure2_trajectories.py` | Figure 2 | `revision_trajectory_aggregate_short.pdf` |
+| `multibehavior_rationales.py` | The agents' reasoning on contested cases for the codes with two indicators (Discussion) | `multibehavior_rationales.txt`, kept local because it contains utterance text |
+
+Run `table1_12codes.py` before `rq1_rq2_12codes.py`. `table1_12codes.py`, `reasoning_distance_checks.py`, `interagent_and_nocode_checks.py`, `aggregate_trajectory.py` and `multibehavior_rationales.py` need the restricted data files. The other scripts run from files in this repository.
+
+The codebook similarity values in `analysis_outputs/codebook_stability.csv` were computed by embedding each round's revised codebook with all-MiniLM-L6-v2. The revised codebooks are not shared because the reviser copied tutor utterances into some definitions.
+
+Files named `combined_10points.csv`, `combined_12points.csv`, `codebook_analysis.csv` and `table1_*_from_datapoint.*` come from earlier 10-code versions of these analyses.
+
 ### Requirements
 
 - Python 3.10+ with packages in `part3_experiment_package/requirements.txt` (pandas, numpy, scipy, scikit-learn, matplotlib, sentence-transformers).
