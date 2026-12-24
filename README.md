@@ -2,6 +2,12 @@
 
 Research code for studying how LLM coding disagreements and codebook revisions affect agreement with human qualitative labels on dialogue data.
 
+## Paper
+
+This repository holds the code for:
+
+Khatri, V., Tajik, E., Shahrokhian, B., & Borchers, C. (2027). Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty. Short paper accepted at the 17th International Learning Analytics & Knowledge Conference (LAK 2027). Preprint: https://arxiv.org/abs/2612.19378
+
 ## Data
 
 **Transcript and tutoring data are not included in this repository** (restricted use). To obtain the underlying datasets, contact the original study authors on request. The experiment package expects confidential CSVs under `part3_experiment_package/data/`; see `part3_experiment_package/data/README.txt` for the required filenames.
